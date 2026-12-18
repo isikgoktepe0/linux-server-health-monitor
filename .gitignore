@@ -1,0 +1,14 @@
+# Runtime data
+check-count.txt
+last-check-date.txt
+
+# Generated logs
+logs/*
+!logs/.gitkeep
+
+# Temporary files
+*.swp
+*.bak
+*.save
+*.tmp
+debug.log
